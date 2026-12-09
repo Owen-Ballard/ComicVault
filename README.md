@@ -1,6 +1,6 @@
 # ComicVault
 
-ComicVault is a web application that allows users to discover comic books and manage thier personal comic book collections.
+ComicVault is a web application that allows users to discover comic books and manage their personal comic book collections.
 
 ## Live Website
 
@@ -21,7 +21,7 @@ https://owen-ballard.github.io/ComicVault/
 ## Technologies Used
 
 - React
-- Typescript
+- TypeScript
 - Vite
 - Bootstrap
 - CSS
@@ -35,16 +35,16 @@ https://owen-ballard.github.io/ComicVault/
 
 Install dependencies: 
 
-'npm install'
+`npm install`
 
-Configure the following environment variables in a '.env.local' file:
+Configure the following environment variables in a `.env.local` file:
 
-- 'VITE_SUPABASE_URL'
-- 'VITE_SUPABASE_PUBLISHABLE_KEY'
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_PUBLISHABLE_KEY`
 
 Start the development server:
 
-'npm run dev'
+`npm run dev`
 
 The application requires a configured Supabase database, GitHub authentication, and the deployed search-comics Edge Function with a Metron API token.
 
